@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Modal sem JavaScript */
+.modal-overlay {
+    display: none;
+}
+
+#controle-modal:checked ~ .modal-overlay {
+    display: flex;
+}
